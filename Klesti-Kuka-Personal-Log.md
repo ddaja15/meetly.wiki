@@ -1,7 +1,7 @@
 <h2>Week 1</h2>
 <ol>
-    <li>test1</li>
-    <li>test2</li>
+    <li>Discussed about the project idea and requirements</li>
+    <li>Thinking and researching about what technology to use</li>
     <li>test3</li>
     <li>test4</li>
 </ol>
