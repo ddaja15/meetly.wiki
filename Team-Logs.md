@@ -1,8 +1,8 @@
-Deni Daja:
+<h1>Deni Daja:</h1>
 
-Klesti Kuka:
+<h1>Klesti Kuka:</h1>
 
-<strong>Bojken Sina:</strong>
+<h1>Bojken Sina:</h1>
 
   Studied Routers In Symfony and its documentation
 
@@ -14,4 +14,4 @@ Klesti Kuka:
 
   I still need to check Doctrine in Symfony
 
-Ernit Hoxha:
+<h1>Ernit Hoxha:</h1>
