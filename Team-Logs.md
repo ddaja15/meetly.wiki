@@ -9,4 +9,5 @@ Bojken Sina:
   Studied Twig and almost all of its documentation
   Studied Services in Symfony
   I still need to check Doctrine in Symfony
+
 Ernit Hoxha:
