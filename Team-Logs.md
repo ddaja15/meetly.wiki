@@ -4,8 +4,6 @@ Klesti Kuka:
 
 Bojken Sina:
 
-  Until Week 3:
-
   Studied Routers In Symfony and its documentation
 
   Studied Controllers in Symfony
