@@ -2,7 +2,7 @@ Deni Daja:
 
 Klesti Kuka:
 
-Bojken Sina:
+<strong>Bojken Sina:</strong>
 
   Studied Routers In Symfony and its documentation
 
