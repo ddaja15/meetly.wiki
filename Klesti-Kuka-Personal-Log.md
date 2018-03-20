@@ -2,7 +2,7 @@
 <ol>
     <li>Discussed about the project idea and requirements</li>
     <li>Thinking and researching about what technology to use</li>
-    <li>test3</li>
+    <li>Meeting with the team members</li>
     <li>test4</li>
 </ol>
 
