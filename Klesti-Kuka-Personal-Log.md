@@ -2,8 +2,8 @@
 <ol>
     <li>Discussed about the project idea and requirements</li>
     <li>Thinking and researching about what technology to use</li>
-    <li>Meeting with the team members</li>
-    <li>test4</li>
+    <li>Meeting with the team members and discussing about the project idea</li>
+    <li>Creating github accounts and joining our project's repository as a collaborator</li>
 </ol>
 
 <h2>Week 2</h2>
