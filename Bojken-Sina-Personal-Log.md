@@ -1,3 +1,16 @@
+<h1>
+<h5>Week1</h5>
+<hr>
+<br>
+<br>
+</h1>
+<h5>Week 2</h5>
+<hr>
+<ol>
+<li>Met with team members and talked about the project</li>
+<li>We created an account in bitbucket in order for us to keep track of the projects progress</li>
+<li>We created an account in github</li>
+</ol> 
 <h5>Week 3</h5>
 <hr>
 <ol>
