@@ -8,10 +8,10 @@
 
 <h2>Week 2</h2>
 <ol>
-    <li>test1</li>
-    <li>test2</li>
-    <li>test3</li>
-    <li>test4</li>
+    <li>Studying about Git</li>
+    <li>Testing Git commit, Git push</li>
+    <li>Testing merging in test Project</li>
+    <li>Starting Symfony tutorials</li>
 </ol>
 <h2>Week 3</h2>
 <ol>
