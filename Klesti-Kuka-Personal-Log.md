@@ -12,7 +12,7 @@
     <li>Testing Git commit, Git push</li>
     <li>Testing merging in test Project</li>
     <li>Starting Symfony tutorials</li>
-    <li>Team meeting</li>
+    <li>Team meeting and discussing about sharing our duties</li>
 </ol>
 <h2>Week 3</h2>
 <ol>
