@@ -2,7 +2,7 @@
 <ul>
     <li>Studying Git in the Git website tutorials</li>
     <li>Checking out Symfony and its tutorials</li>
-    <li>Re-creating github account.</li>
+    <li>Re-creating github account</li>
 </ul>
 
 <h2>Week 1</h2>
@@ -10,5 +10,5 @@
     <li>Meeting with the team members and thinking about an idea for the project</li>
     <li>Discussed about the project idea and requirements</li>
     <li>Researching about what technology to use</li>
-    <li>Errors creating Github account. It was marked as flagged.</li>
+    <li>Errors creating Github account. It was marked as flagged</li>
 </ul>
