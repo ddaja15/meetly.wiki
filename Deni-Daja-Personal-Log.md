@@ -1,3 +1,10 @@
+Week 3:
+<ul>
+<li>We assigned a meeting with the inspectory to get extra information about their current workflow</li>
+<li>We decided on the user requirements and system requirements and distributed the job on the report</li>
+<li>We did a small workshop on Symfony to get all members on track with the technology</li>
+</ul>
+
 Week 2:
 <ul>
 <li>We discussed and decided on the project features</li>
