@@ -2,7 +2,7 @@ Week 2:
 <ul>
 <li>We discussed and decided on the project features</li>
 <li>We agreed on the technology stack, Symfony and React Native</li>
-<li>We thought of a possible job distribution between the members</li>
+<li>We  decided the job distribution between the members</li>
 </ul>
 
 Week 1:
