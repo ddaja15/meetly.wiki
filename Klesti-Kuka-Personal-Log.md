@@ -1,6 +1,6 @@
 <h2>Week 3</h2>
 <ol>
-    <li>Started studying Symfony</li>
+    <li>Studying Symfony</li>
     <li>Routers, Controllers and Twig tutorials</li>
     <li>Studying Doctrine and testing it on TestProject and Database</li>
 </ol>
