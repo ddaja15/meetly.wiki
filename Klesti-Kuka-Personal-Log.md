@@ -1,8 +1,16 @@
+<h2>Week 4</h2>
+<ol>
+    <li>Thinking about some potential Functional Requirements of our project</li>
+    <li></li>
+    <li></li>
+    <li></li>
+</ol>
+
 <h2>Week 3</h2>
 <ol>
     <li>Studying Symfony</li>
     <li>Routers, Controllers and Twig tutorials</li>
-    <li>Studying Doctrine and testing it on TestProject and Database</li>
+    <li>Studying Doctrine and testing it on TestProject and TestDatabase</li>
 </ol>
 
 <h2>Week 2</h2>
