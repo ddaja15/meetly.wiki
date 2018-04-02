@@ -1,3 +1,10 @@
+Week 4:
+<ul>
+<li>As a team we finished our part of the document, i personally wrote the sections 1 and 2, until requirements.</li>
+<li>We tried to wrap up all the programming tutorials so we can start coding as soon as possible</li>
+<li>We kept in touch in our communication channel and brainstormed ideas about the system</li>
+</ul>
+
 Week 3:
 <ul>
 <li>We assigned a meeting with the inspectory to get extra information about their current workflow</li>
