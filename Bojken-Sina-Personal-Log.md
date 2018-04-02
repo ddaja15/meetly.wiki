@@ -1,3 +1,10 @@
+<h5>Week4</h5>
+<hr>
+<ol>
+<li>Divided work regarding final draft</li>
+<li>Worked on Non-Functional Requirements</li>
+</ol>
+<br>
 <h5>Week 3</h5>
 <hr>
 <ol>
