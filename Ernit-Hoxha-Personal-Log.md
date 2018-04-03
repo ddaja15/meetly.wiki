@@ -1,10 +1,15 @@
 <h2>Week 3</h2>
 <ul>
+    <li>We devided the work </li>
+    <li>Worked on  Non – Functional Requirements such as usability, performance, etc </li>
+</ul>
+
+<h2>Week 3</h2>
+<ul>
     <li>Studyied Controllers in Symfoni  </li>
     <li>Studied the twig, routers and their documentation </li>
     <li>Finished the all the synfomy Tutorials</li>
 </ul>
-
 
 
 <h2>Week 2</h2>
