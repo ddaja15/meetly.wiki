@@ -1,6 +1,6 @@
 <h2>Week 3</h2>
 <ul>
-    <li>Studyied Controllers in Synfoni  /li>
+    <li>Studyied Controllers in Synfoni  </li>
     <li>Studied the twig, routers and their documentation </li>
     <li>Finished the all the synfony Tutorials</li>
 </ul>
