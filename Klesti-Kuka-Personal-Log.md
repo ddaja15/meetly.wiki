@@ -2,7 +2,7 @@
 <ol>
     <li>Thinking about potential constraints and dependencies of this system</li>
     <li>Thinking about some potential Functional Requirements of our project</li>
-    <li>Working on constraints and dependencies and Functional Requirements Documentation</li>
+    <li>Working on Constraints, Dependencies and Functional Requirements Documentation</li>
     <li>Finished Symfony Tutorials</li>
 </ol>
 
