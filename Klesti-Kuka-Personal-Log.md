@@ -1,9 +1,8 @@
 <h2>Week 4</h2>
 <ol>
+    <li>Thinking about potential constraints and dependencies of this system</li>
     <li>Thinking about some potential Functional Requirements of our project</li>
-    <li></li>
-    <li></li>
-    <li></li>
+    <li>Working on constraints and dependencies and Functional Requirements Documentation</li>
 </ol>
 
 <h2>Week 3</h2>
