@@ -1,3 +1,12 @@
+<h5>Week 5</h5>
+<hr>
+<ol>
+<li>Checked again non-functional requirements.</li>
+<li>Studied User Scenarios</li>
+<li>Studied User Models</li>
+<li>Studied Class Models</li>
+</ol>
+<br>
 <h5>Week4</h5>
 <hr>
 <ol>
@@ -24,6 +33,6 @@
 <h1>
 <h5>Week1</h5>
 <hr>
-<br>
+<ol>
 <br>
  
