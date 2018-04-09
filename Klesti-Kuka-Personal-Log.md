@@ -1,3 +1,11 @@
+<h2>Week 5</h2>
+<ol>
+    <li>Thinking about the UI of the Meetly Website and the Meetly Mobile Application</li>
+    <li>Doing some UI sketches of the Meetly Website</li>
+    <li>Doing some UI sketches of the Meetly Mobile Application</li>
+    <li>Uploading sketches on our repository</li>
+</ol>
+
 <h2>Week 4</h2>
 <ol>
     <li>Thinking about potential constraints and dependencies of this system</li>
