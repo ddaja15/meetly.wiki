@@ -1,3 +1,10 @@
+<h2>Week 5</h2>
+<ul>
+    <li>Making a review of non-functional requirements</li>
+    <li>Studied User Scenarios</li>
+    <li>Studied USER CASES DIAGRAMS</li>
+</ul>
+
 <h2>Week 4</h2>
 <ul>
     <li>We devided the work </li>
