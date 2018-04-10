@@ -1,3 +1,11 @@
+Week 5:
+<ul>
+<li>I added 30 user scenarios in the Requirements document</li>
+<li>I fixed and edited the Requirements document, including functional and non-functional requirements<li>
+<li>We kept in touch in our communication channel and distrubuted future work</li>
+</ul>
+
+
 Week 4:
 <ul>
 <li>As a team we finished our part of the document, i personally wrote the sections 1 and 2, until requirements.</li>
