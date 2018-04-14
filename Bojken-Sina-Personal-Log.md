@@ -1,3 +1,10 @@
+<h5>Week 6</h5>
+<hr>
+<ol>
+<li>Wrote User Cases</li>
+<li>Wrote User Diagrams</li>
+</ol>
+<br>
 <h5>Week 5</h5>
 <hr>
 <ol>
