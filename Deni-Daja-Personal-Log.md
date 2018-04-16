@@ -1,3 +1,10 @@
+Week 6:
+<ul>
+<li>I added the User Scenarios in a tabular form</li>
+<li>I fixed and edited parts of the Requirements document, mostly focused on non-functional requirements as some of the poitns where lacking</li>
+<li>I decided the job distribution for future work regarding UML Diagrams</li>
+</ul>
+
 Week 5:
 <ul>
 <li>I added 30 user scenarios in the Requirements document</li>
