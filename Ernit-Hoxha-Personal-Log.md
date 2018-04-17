@@ -1,3 +1,10 @@
+<h2>Week 6</h2>
+<ul>
+    <li>Making a review of User Cases Diagrams and User Scenarios</li>
+    <li>Working on user cases</li>
+ 
+</ul>
+
 <h2>Week 5</h2>
 <ul>
     <li>Making a review of non-functional requirements</li>
