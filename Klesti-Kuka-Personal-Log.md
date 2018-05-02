@@ -1,3 +1,10 @@
+<h2>Week 6</h2>
+<ol>
+    <li>Studying User Scenarios</li>
+    <li>Studying Use Cases</li>
+    <li>Studying UML Diagrams</li>
+</ol>
+
 <h2>Week 5</h2>
 <ol>
     <li>Thinking about the UI of the Meetly Website and the Meetly Mobile Application</li>
