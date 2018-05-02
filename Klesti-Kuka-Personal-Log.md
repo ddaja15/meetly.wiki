@@ -1,6 +1,5 @@
 <h2>Week 6</h2>
 <ol>
-    <li>Studying User Scenarios</li>
     <li>Studying Use Cases</li>
     <li>Studying UML Diagrams</li>
 </ol>
