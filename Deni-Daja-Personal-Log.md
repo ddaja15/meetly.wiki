@@ -1,3 +1,10 @@
+Week 7:
+<ul>
+<li>I am working on object/class/collaboration/sequence diagrams</li>
+<li>I am programming the system on web and mobile</li>
+</ul>
+
+
 Week 6:
 <ul>
 <li>I added the User Scenarios in a tabular form</li>
