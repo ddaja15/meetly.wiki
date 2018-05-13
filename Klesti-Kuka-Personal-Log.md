@@ -1,3 +1,12 @@
+<h2>Week 7</h2>
+<ol>
+    <li>Creating the ER Diagram</li>
+    <li>Creating the DB Schema Diagram</li>
+    <li>Creating the Class Diagram</li>
+    <li>Creating the meetly database and dealing controllers in Symfony</li>
+    <li>Following the UI Sketches and researching for a UI template</li>
+</ol>
+
 <h2>Week 6</h2>
 <ol>
     <li>Studying Use Cases</li>
