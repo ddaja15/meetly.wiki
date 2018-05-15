@@ -1,3 +1,10 @@
+Week 8:
+<ul>
+<li>I created deployment, object, and component diagrams</li>
+<li>I gathered all the teams diagrams, editted where necessary and included them in the final document</li>
+<li>I started programming the web application and mobile application</li>
+</ul>
+
 Week 7:
 <ul>
 <li>I am working on object/class/collaboration/sequence diagrams</li>
