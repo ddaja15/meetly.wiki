@@ -1,3 +1,12 @@
+<h5>Week 7</h5>
+<hr>
+<ol>
+<li>Rechecked User Scenario Diagrams</li>
+<li>Created Activity Diagrams</li>
+<li>Created State Diagram</li>
+<li>Created Collaboration Diagram</li>
+</ol>
+br
 <h5>Week 6</h5>
 <hr>
 <ol>
