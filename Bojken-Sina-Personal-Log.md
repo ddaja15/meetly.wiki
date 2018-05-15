@@ -6,7 +6,7 @@
 <li>Created State Diagram</li>
 <li>Created Collaboration Diagram</li>
 </ol>
-br
+<br>
 <h5>Week 6</h5>
 <hr>
 <ol>
