@@ -1,15 +1,15 @@
 <h2>Week 8</h2>
 <ul>
-    <li>Created Activity Diagrams</li>
-    <li>Created Sequence Diagrams /li>
+    <li>Created Activity Diagrams </li>
+    <li>Created Sequence Diagrams </li>
     
 </ul>
 
 <h2>Week 7</h2>
 <ul>
-    <li>Working on Activity Diagrams</li>
-    <li>Working on Sequence Diagrams /li>
-    <li>Working on Data Flow Diagram /li>
+    <li>Working on Activity Diagrams </li>
+    <li>Working on Sequence Diagrams </li>
+    <li>Working on Data Flow Diagram </li>
  
 </ul>
 
