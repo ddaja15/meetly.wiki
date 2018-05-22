@@ -1,3 +1,11 @@
+<h5>Week 8</h5>
+<hr>
+<ol>
+<li> Rechecked Activity Diagrams</li>
+<li>Rechecked Sequence Diagrams</li>
+<li>Rechecked State Diagrams</li>
+</ol>
+<br>
 <h5>Week 7</h5>
 <hr>
 <ol>
