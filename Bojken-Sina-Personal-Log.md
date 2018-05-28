@@ -1,11 +1,11 @@
-<h5>Week 8 </h5>
+<h5>Week 9</h5>
 <hr>
 <ol>
 <li> Wrote Network Analysis Diagram</li>
 <li> Wrote Gantt Chart </li>
 </ol>
 <br>
-<h5>Week 9</h5>
+<h5>Week 8</h5>
 <hr>
 <ol>
 <li> Rechecked Activity Diagrams</li>
