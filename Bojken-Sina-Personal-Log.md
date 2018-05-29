@@ -3,6 +3,7 @@
 <ol>
 <li> Wrote Network Analysis Diagram</li>
 <li> Wrote Gantt Chart </li>
+<li> Worked On The Employee Module Section Of The Program </li>
 </ol>
 <br>
 <h5>Week 8</h5>
