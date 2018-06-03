@@ -1,3 +1,9 @@
+<h2>Week 11</h2>
+<ol>
+    <li>Working on Controllers</li>
+    <li>Testing Server Deployment</li>
+</ol>
+
 <h2>Week 10</h2>
 <ol>
     <li>Dealing with the 3-step Modal on the Map Module</li>
