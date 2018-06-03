@@ -1,4 +1,4 @@
-<h2>Week 9</h2>
+<h2>Week 10</h2>
 <ol>
     <li>Dealing with the 3-step Modal on the Map Module</li>
     <li>Modifying Sequence Diagrams</li>
@@ -6,12 +6,17 @@
     <li>Modifying Class Diagram</li>
 </ol>
 
-<h2>Week 8</h2>
+<h2>Week 9</h2>
 <ol>
     <li>Adding charts in the Dashboard Module</li>
     <li>Integrating Google Maps in the Map Module</li>
     <li>Testing Nelmio/Alice</li>
     <li>Rechecking Diagrams</li>
+</ol>
+
+<h2>Week 8</h2>
+<ol>
+Midterms
 </ol>
 
 <h2>Week 7</h2>
