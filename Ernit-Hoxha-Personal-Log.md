@@ -1,3 +1,11 @@
+<h2>Week 10</h2>
+<ul>
+    <li>Rechecked Activity Diagrams </li>
+    <li>Rechecked Sequence Diagrams </li>
+    
+</ul>
+
+
 <h2>Week 9</h2>
 <ul>
     <li>After we checked the Activity Diagrams with professor I made changes on Activity Diagrams </li>
